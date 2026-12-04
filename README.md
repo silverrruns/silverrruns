@@ -1,5 +1,3 @@
-[INFO](https://rentry.co/yummy)
-
 <img width="750" height="932" alt="image" src="https://github.com/user-attachments/assets/8b1ad931-1f82-41df-b0e9-e188d0f5481f" />
 
 
